@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FITACCESS - Plataforma de gestión de gimnasios: disponibilidad de máquinas, clases grupales y estado de membresía.">
+  <title>Clases grupales | FITACCESS</title>
+  <link rel="icon" href="../favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Menú lateral">
+      <a class="brand" href="../index.html">
+        <img class="brand-logo" src="../assets/icons/logo.svg" alt="Logo de FITACCESS" width="40" height="40">
+        <div>
+          <span class="brand-name">FITACCESS</span>
+          <span class="brand-tag">Gestión de Gimnasios</span>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav" aria-label="Navegación principal">
+        <a class="nav-link" href="../index.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+          <span>Inicio</span>
+        </a>
+        <a class="nav-link" href="../pages/maquinas.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9.5v5"/><path d="M21 9.5v5"/><path d="M6.5 12h11"/></svg>
+          <span>Máquinas</span>
+        </a>
+        <a class="nav-link is-active" href="../pages/clases.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+          <span>Clases grupales</span>
+        </a>
+        <a class="nav-link" href="../pages/membresia.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+          <span>Membresía</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-user" aria-label="Usuario de demostración">
+        <div class="user-avatar" aria-hidden="true">JR</div>
+        <div class="user-info">
+          <strong>Jaime Rodríguez</strong>
+          <span>Plan Pro · Activa</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-brand-mobile">
+          <a class="topbar-brand-left" href="../index.html">
+            <img src="../assets/icons/logo.svg" alt="Logo de FITACCESS" width="30" height="30">
+            <span>FITACCESS</span>
+          </a>
+          <span class="badge badge-available">Membresía Activa</span>
+        </div>
+
+        <div class="topbar-title-group">
+          <h1>Clases grupales</h1>
+          <p class="topbar-subtitle">Explora los horarios disponibles y gestiona tus reservas fácilmente.</p>
+        </div>
+
+        <div class="topbar-actions">
+          <span class="status-pill" aria-label="Aforo de demostración">
+            <span class="status-dot" aria-hidden="true"></span>
+            Aforo: 42% · Moderado
+          </span>
+          <a class="btn btn-accent" href="../pages/clases.html">Reservar clase</a>
+        </div>
+      </header>
+
+      <main id="contenido-principal" class="content">
+        <div class="demo-banner" role="note">
+          <span><strong>Modo demostración:</strong> los datos de disponibilidad, cupos y pagos mostrados son ficticios con fines de prototipo.</span>
+        </div>
+
+        <section class="quick-classes-banner" aria-labelledby="proxima-clase-titulo">
+          <div>
+            <span class="quick-eyebrow">Acceso rápido · Próxima sesión</span>
+            <h2 id="proxima-clase-titulo">Spinning HIIT · Hoy a las 18:00</h2>
+            <p>Quedan 4 cupos en Sala Ciclo con Coach Laura Méndez.</p>
+          </div>
+          <div class="quick-classes-actions">
+            <a class="btn btn-accent-bright" href="#reserva-form">Confirmar reserva</a>
+          </div>
+        </section>
+
+        <section id="lista-clases" aria-labelledby="horario-clases-titulo">
+          <div class="section-header">
+            <div>
+              <h2 id="horario-clases-titulo" class="section-title">Horario de clases grupales</h2>
+              <p class="section-desc">Filtra por turno y reserva tu cupo en un solo toque.</p>
+            </div>
+          </div>
+
+          <input class="filter-radio" type="radio" name="shift-filter" id="turno-todos" checked>
+          <input class="filter-radio" type="radio" name="shift-filter" id="turno-manana">
+          <input class="filter-radio" type="radio" name="shift-filter" id="turno-tarde">
+          <input class="filter-radio" type="radio" name="shift-filter" id="turno-noche">
+
+          <div class="filter-bar" role="group" aria-label="Filtrar clases por turno">
+            <label class="filter-pill" for="turno-todos">Todos los turnos (6)</label>
+            <label class="filter-pill" for="turno-manana">Mañana (2)</label>
+            <label class="filter-pill" for="turno-tarde">Tarde (2)</label>
+            <label class="filter-pill" for="turno-noche">Noche (2)</label>
+          </div>
+
+          <div class="class-list">
+            <article class="class-item" data-shift="manana">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>07:00</strong>
+                  <span>45 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Movilidad y Core</h3>
+                  <p class="class-meta">Coach Andrea Silva · Sala Estudio · Todos los niveles</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-available">9 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-1">
+                <label class="reserve-label" for="clase-1">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+
+            <article class="class-item" data-shift="manana">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>08:30</strong>
+                  <span>50 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Entrenamiento Funcional</h3>
+                  <p class="class-meta">Coach Camila Rojas · Box Funcional · Intermedio</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-available">6 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-2">
+                <label class="reserve-label" for="clase-2">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+
+            <article class="class-item" data-shift="tarde">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>16:30</strong>
+                  <span>45 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Body Pump</h3>
+                  <p class="class-meta">Coach Martín Paredes · Sala Fuerza · Intermedio</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-available">5 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-3">
+                <label class="reserve-label" for="clase-3">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+
+            <article class="class-item" data-shift="tarde">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>18:00</strong>
+                  <span>45 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Spinning HIIT</h3>
+                  <p class="class-meta">Coach Laura Méndez · Sala Ciclo · Intermedio</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-available">4 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-4" checked>
+                <label class="reserve-label" for="clase-4">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+
+            <article class="class-item" data-shift="noche">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>19:00</strong>
+                  <span>60 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Yoga Funcional</h3>
+                  <p class="class-meta">Coach Diego Vargas · Sala Zen · Todos los niveles</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-available">7 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-5">
+                <label class="reserve-label" for="clase-5">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+
+            <article class="class-item" data-shift="noche">
+              <div class="class-main">
+                <div class="class-time">
+                  <strong>20:00</strong>
+                  <span>50 min</span>
+                </div>
+                <div class="class-details">
+                  <h3>Cross Training</h3>
+                  <p class="class-meta">Coach Camila Rojas · Box Funcional · Avanzado</p>
+                </div>
+              </div>
+              <div class="class-side">
+                <span class="badge badge-busy">2 cupos</span>
+                <input class="reserve-toggle" type="checkbox" id="clase-6">
+                <label class="reserve-label" for="clase-6">
+                  <span class="text-default">Reservar</span>
+                  <span class="text-reserved">&#10003; Reservada</span>
+                </label>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="reserva-form" class="card" aria-labelledby="titulo-form-reserva">
+          <h2 id="titulo-form-reserva" class="section-title">Reserva con recordatorio</h2>
+          <p class="section-desc">Completa los datos para registrar tu cupo o solicitar lista de espera.</p>
+
+          <form action="#reserva-confirmada" method="get" class="form-grid" style="margin-top: 1.25rem;">
+            <div class="form-field">
+              <label for="select-clase">Clase grupal</label>
+              <select id="select-clase" name="clase" required>
+                <option value="">Selecciona una clase</option>
+                <option value="spinning">Spinning HIIT · 18:00</option>
+                <option value="yoga">Yoga Funcional · 19:00</option>
+                <option value="cross">Cross Training · 20:00</option>
+                <option value="pilates">Pilates Core · 20:30 (Lista de espera)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="input-fecha">Fecha de asistencia</label>
+              <input id="input-fecha" name="fecha" type="date" value="2026-12-07" required>
+            </div>
+
+            <div class="form-field">
+              <label for="input-socio">Nombre del socio</label>
+              <input id="input-socio" name="socio" type="text" value="Jaime Rodríguez" required>
+            </div>
+
+            <div class="form-field">
+              <label for="input-correo">Correo de confirmación</label>
+              <input id="input-correo" name="correo" type="email" placeholder="nombre@ejemplo.com" value="jaime.rodriguez@demo.fitaccess" required>
+              <span class="form-hint">Se enviará recordatorio 30 minutos antes (simulado).</span>
+            </div>
+
+            <div class="form-field form-field-full">
+              <button class="btn btn-accent" type="submit">Confirmar reserva de demostración</button>
+            </div>
+          </form>
+
+          <div id="reserva-confirmada" class="feedback-box" role="status" aria-live="polite">
+            <span>&#10003; Tu reserva de demostración fue registrada correctamente. Recuerda llegar 10 minutos antes.</span>
+            <a class="btn btn-outline" href="#lista-clases">Volver al horario</a>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <span>FITACCESS · Plataforma de Gestión de Gimnasios</span>
+        <span>Interfaz responsive HTML5 y CSS3 · Datos de demostración</span>
+      </footer>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Navegación móvil">
+    <div class="bottom-nav-list">
+      <a class="bottom-nav-link" href="../index.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+        <span>Inicio</span>
+      </a>
+      <a class="bottom-nav-link" href="../pages/maquinas.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9.5v5"/><path d="M21 9.5v5"/><path d="M6.5 12h11"/></svg>
+        <span>Máquinas</span>
+      </a>
+      <a class="bottom-nav-link is-active" href="../pages/clases.html" aria-current="page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+        <span>Clases</span>
+      </a>
+      <a class="bottom-nav-link" href="../pages/membresia.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg>
+        <span>Membresía</span>
+      </a>
+    </div>
+  </nav>
+</body>
+</html>
